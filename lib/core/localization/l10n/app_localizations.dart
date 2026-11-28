@@ -99,6 +99,192 @@ abstract class AppLocalizations {
     Locale('en'),
     Locale('fr')
   ];
+
+  /// No description provided for @appTitle.
+  ///
+  /// In fr, this message translates to:
+  /// **'Auto-École Pro'**
+  String get appTitle;
+
+  /// No description provided for @navDashboard.
+  ///
+  /// In fr, this message translates to:
+  /// **'Accueil'**
+  String get navDashboard;
+
+  /// No description provided for @navCandidats.
+  ///
+  /// In fr, this message translates to:
+  /// **'Candidats'**
+  String get navCandidats;
+
+  /// No description provided for @navPlanning.
+  ///
+  /// In fr, this message translates to:
+  /// **'Planning'**
+  String get navPlanning;
+
+  /// No description provided for @navExamens.
+  ///
+  /// In fr, this message translates to:
+  /// **'Examens'**
+  String get navExamens;
+
+  /// No description provided for @navSettings.
+  ///
+  /// In fr, this message translates to:
+  /// **'Réglages'**
+  String get navSettings;
+
+  /// No description provided for @themeMode.
+  ///
+  /// In fr, this message translates to:
+  /// **'Thème'**
+  String get themeMode;
+
+  /// No description provided for @lightMode.
+  ///
+  /// In fr, this message translates to:
+  /// **'Clair'**
+  String get lightMode;
+
+  /// No description provided for @darkMode.
+  ///
+  /// In fr, this message translates to:
+  /// **'Sombre'**
+  String get darkMode;
+
+  /// No description provided for @language.
+  ///
+  /// In fr, this message translates to:
+  /// **'Langue'**
+  String get language;
+
+  /// No description provided for @loginTitle.
+  ///
+  /// In fr, this message translates to:
+  /// **'Connexion Auto-École'**
+  String get loginTitle;
+
+  /// No description provided for @emailLabel.
+  ///
+  /// In fr, this message translates to:
+  /// **'Adresse Email'**
+  String get emailLabel;
+
+  /// No description provided for @passwordLabel.
+  ///
+  /// In fr, this message translates to:
+  /// **'Mot de passe'**
+  String get passwordLabel;
+
+  /// No description provided for @loginButton.
+  ///
+  /// In fr, this message translates to:
+  /// **'Se connecter'**
+  String get loginButton;
+
+  /// No description provided for @logoutButton.
+  ///
+  /// In fr, this message translates to:
+  /// **'Déconnexion'**
+  String get logoutButton;
+
+  /// No description provided for @authError.
+  ///
+  /// In fr, this message translates to:
+  /// **'Email ou mot de passe incorrect'**
+  String get authError;
+
+  /// No description provided for @rememberMe.
+  ///
+  /// In fr, this message translates to:
+  /// **'Se souvenir de moi'**
+  String get rememberMe;
+
+  /// No description provided for @forgotPassword.
+  ///
+  /// In fr, this message translates to:
+  /// **'Mot de passe oublié ?'**
+  String get forgotPassword;
+
+  /// No description provided for @resetPasswordTitle.
+  ///
+  /// In fr, this message translates to:
+  /// **'Réinitialiser le mot de passe'**
+  String get resetPasswordTitle;
+
+  /// No description provided for @resetPasswordDesc.
+  ///
+  /// In fr, this message translates to:
+  /// **'Entrez votre email pour recevoir un lien de réinitialisation.'**
+  String get resetPasswordDesc;
+
+  /// No description provided for @sendResetLink.
+  ///
+  /// In fr, this message translates to:
+  /// **'Envoyer le lien'**
+  String get sendResetLink;
+
+  /// No description provided for @resetLinkSent.
+  ///
+  /// In fr, this message translates to:
+  /// **'Un email de réinitialisation a été envoyé !'**
+  String get resetLinkSent;
+
+  /// No description provided for @orContinueWith.
+  ///
+  /// In fr, this message translates to:
+  /// **'Ou continuer avec'**
+  String get orContinueWith;
+
+  /// No description provided for @googleSignIn.
+  ///
+  /// In fr, this message translates to:
+  /// **'Continuer avec Google'**
+  String get googleSignIn;
+
+  /// No description provided for @phoneSignIn.
+  ///
+  /// In fr, this message translates to:
+  /// **'Téléphone (SMS)'**
+  String get phoneSignIn;
+
+  /// No description provided for @phoneNumberLabel.
+  ///
+  /// In fr, this message translates to:
+  /// **'Numéro de téléphone (+213...)'**
+  String get phoneNumberLabel;
+
+  /// No description provided for @sendCode.
+  ///
+  /// In fr, this message translates to:
+  /// **'Envoyer le code'**
+  String get sendCode;
+
+  /// No description provided for @enterSmsCode.
+  ///
+  /// In fr, this message translates to:
+  /// **'Entrez le code SMS à 6 chiffres'**
+  String get enterSmsCode;
+
+  /// No description provided for @verifyCode.
+  ///
+  /// In fr, this message translates to:
+  /// **'Vérifier'**
+  String get verifyCode;
+
+  /// No description provided for @errorTitle.
+  ///
+  /// In fr, this message translates to:
+  /// **'Erreur de connexion'**
+  String get errorTitle;
+
+  /// No description provided for @okButton.
+  ///
+  /// In fr, this message translates to:
+  /// **'Compris'**
+  String get okButton;
 }
 
 class _AppLocalizationsDelegate
