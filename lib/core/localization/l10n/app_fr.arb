@@ -30,5 +30,18 @@
   "enterSmsCode": "Entrez le code SMS à 6 chiffres",
   "verifyCode": "Vérifier",
   "errorTitle": "Erreur de connexion",
-  "okButton": "Compris"
+  "okButton": "Compris",
+  "brandSlogan": "La gestion intelligente de votre auto-école",
+"poweredBy": "by New Vision DZ",
+"welcomeBack": "Bon retour sur NV PermisPro",
+"signInSubtitle": "Pilotez vos candidats, séances et examens en toute simplicité.",
+"createAccountTitle": "Créer votre espace",
+"createAccountSubtitle": "Lancez la gestion digitale de votre auto-école en 1 minute.",
+"fullNameLabel": "Nom de l'auto-école ou du gérant",
+"signUpButton": "Créer mon compte",
+"noAccountYet": "Nouveau sur NV PermisPro ?",
+"createOne": "Créer un compte",
+"alreadyHaveAccount": "Vous avez déjà un compte ?",
+"signInNow": "Se connecter",
+"phoneSignUpHint": "Inscription ou connexion rapide par SMS sécurisé"
 }

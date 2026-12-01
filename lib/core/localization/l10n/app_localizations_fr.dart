@@ -101,4 +101,46 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get okButton => 'Compris';
+
+  @override
+  String get brandSlogan => 'La gestion intelligente de votre auto-école';
+
+  @override
+  String get poweredBy => 'by New Vision DZ';
+
+  @override
+  String get welcomeBack => 'Bon retour sur NV PermisPro';
+
+  @override
+  String get signInSubtitle =>
+      'Pilotez vos candidats, séances et examens en toute simplicité.';
+
+  @override
+  String get createAccountTitle => 'Créer votre espace';
+
+  @override
+  String get createAccountSubtitle =>
+      'Lancez la gestion digitale de votre auto-école en 1 minute.';
+
+  @override
+  String get fullNameLabel => 'Nom de l\'auto-école ou du gérant';
+
+  @override
+  String get signUpButton => 'Créer mon compte';
+
+  @override
+  String get noAccountYet => 'Nouveau sur NV PermisPro ?';
+
+  @override
+  String get createOne => 'Créer un compte';
+
+  @override
+  String get alreadyHaveAccount => 'Vous avez déjà un compte ?';
+
+  @override
+  String get signInNow => 'Se connecter';
+
+  @override
+  String get phoneSignUpHint =>
+      'Inscription ou connexion rapide par SMS sécurisé';
 }

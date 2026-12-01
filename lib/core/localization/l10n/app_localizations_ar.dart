@@ -102,4 +102,45 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get okButton => 'حسناً';
+
+  @override
+  String get brandSlogan => 'أوتو بايلوت – تسيير ذكي لمدرسة السياقة';
+
+  @override
+  String get poweredBy => 'من تطوير New Vision DZ';
+
+  @override
+  String get welcomeBack => 'مرحباً بك في NV PermisPro';
+
+  @override
+  String get signInSubtitle =>
+      'سيّر مترشحيك، حصصك وامتحاناتك بكل احترافية وذكاء.';
+
+  @override
+  String get createAccountTitle => 'إنشاء حساب جديد';
+
+  @override
+  String get createAccountSubtitle =>
+      'ابدأ التسيير الرقمي لمدرسة السياقة في أقل من دقيقة.';
+
+  @override
+  String get fullNameLabel => 'اسم مدرسة السياقة أو المسيّر';
+
+  @override
+  String get signUpButton => 'إنشاء الحساب';
+
+  @override
+  String get noAccountYet => 'جديد في NV PermisPro؟';
+
+  @override
+  String get createOne => 'أنشئ حساباً';
+
+  @override
+  String get alreadyHaveAccount => 'لديك حساب بالفعل؟';
+
+  @override
+  String get signInNow => 'تسجيل الدخول';
+
+  @override
+  String get phoneSignUpHint => 'تسجيل دخول أو إنشاء حساب سريع عبر رمز SMS';
 }

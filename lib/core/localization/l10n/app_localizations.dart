@@ -285,6 +285,84 @@ abstract class AppLocalizations {
   /// In fr, this message translates to:
   /// **'Compris'**
   String get okButton;
+
+  /// No description provided for @brandSlogan.
+  ///
+  /// In fr, this message translates to:
+  /// **'La gestion intelligente de votre auto-école'**
+  String get brandSlogan;
+
+  /// No description provided for @poweredBy.
+  ///
+  /// In fr, this message translates to:
+  /// **'by New Vision DZ'**
+  String get poweredBy;
+
+  /// No description provided for @welcomeBack.
+  ///
+  /// In fr, this message translates to:
+  /// **'Bon retour sur NV PermisPro'**
+  String get welcomeBack;
+
+  /// No description provided for @signInSubtitle.
+  ///
+  /// In fr, this message translates to:
+  /// **'Pilotez vos candidats, séances et examens en toute simplicité.'**
+  String get signInSubtitle;
+
+  /// No description provided for @createAccountTitle.
+  ///
+  /// In fr, this message translates to:
+  /// **'Créer votre espace'**
+  String get createAccountTitle;
+
+  /// No description provided for @createAccountSubtitle.
+  ///
+  /// In fr, this message translates to:
+  /// **'Lancez la gestion digitale de votre auto-école en 1 minute.'**
+  String get createAccountSubtitle;
+
+  /// No description provided for @fullNameLabel.
+  ///
+  /// In fr, this message translates to:
+  /// **'Nom de l\'auto-école ou du gérant'**
+  String get fullNameLabel;
+
+  /// No description provided for @signUpButton.
+  ///
+  /// In fr, this message translates to:
+  /// **'Créer mon compte'**
+  String get signUpButton;
+
+  /// No description provided for @noAccountYet.
+  ///
+  /// In fr, this message translates to:
+  /// **'Nouveau sur NV PermisPro ?'**
+  String get noAccountYet;
+
+  /// No description provided for @createOne.
+  ///
+  /// In fr, this message translates to:
+  /// **'Créer un compte'**
+  String get createOne;
+
+  /// No description provided for @alreadyHaveAccount.
+  ///
+  /// In fr, this message translates to:
+  /// **'Vous avez déjà un compte ?'**
+  String get alreadyHaveAccount;
+
+  /// No description provided for @signInNow.
+  ///
+  /// In fr, this message translates to:
+  /// **'Se connecter'**
+  String get signInNow;
+
+  /// No description provided for @phoneSignUpHint.
+  ///
+  /// In fr, this message translates to:
+  /// **'Inscription ou connexion rapide par SMS sécurisé'**
+  String get phoneSignUpHint;
 }
 
 class _AppLocalizationsDelegate

@@ -30,5 +30,18 @@
   "enterSmsCode": "Enter 6-digit SMS code",
   "verifyCode": "Verify",
   "errorTitle": "Login Error",
-  "okButton": "OK"
+  "okButton": "OK",
+  "brandSlogan": "Smart management for your driving school",
+"poweredBy": "by New Vision DZ",
+"welcomeBack": "Welcome to NV PermisPro",
+"signInSubtitle": "Manage your candidates, lessons, and exams effortlessly.",
+"createAccountTitle": "Create your workspace",
+"createAccountSubtitle": "Digitize your driving school management in under a minute.",
+"fullNameLabel": "Driving school or manager name",
+"signUpButton": "Create Account",
+"noAccountYet": "New to NV PermisPro?",
+"createOne": "Sign up",
+"alreadyHaveAccount": "Already have an account?",
+"signInNow": "Sign in",
+"phoneSignUpHint": "Instant sign-in or sign-up via secure SMS code"
 }

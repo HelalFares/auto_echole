@@ -101,4 +101,46 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get okButton => 'OK';
+
+  @override
+  String get brandSlogan => 'Smart management for your driving school';
+
+  @override
+  String get poweredBy => 'by New Vision DZ';
+
+  @override
+  String get welcomeBack => 'Welcome to NV PermisPro';
+
+  @override
+  String get signInSubtitle =>
+      'Manage your candidates, lessons, and exams effortlessly.';
+
+  @override
+  String get createAccountTitle => 'Create your workspace';
+
+  @override
+  String get createAccountSubtitle =>
+      'Digitize your driving school management in under a minute.';
+
+  @override
+  String get fullNameLabel => 'Driving school or manager name';
+
+  @override
+  String get signUpButton => 'Create Account';
+
+  @override
+  String get noAccountYet => 'New to NV PermisPro?';
+
+  @override
+  String get createOne => 'Sign up';
+
+  @override
+  String get alreadyHaveAccount => 'Already have an account?';
+
+  @override
+  String get signInNow => 'Sign in';
+
+  @override
+  String get phoneSignUpHint =>
+      'Instant sign-in or sign-up via secure SMS code';
 }

@@ -99,4 +99,13 @@ class AuthRepo {
     }
     await _auth.signOut();
   }
+  //sign with email
+  Future<void> signUp(String fullName, String email, String password) async {
+  final cred = await _auth.createUserWithEmailAndPassword(
+    email: email.trim(),
+    password: password,
+  );
+  await cred.user?.updateDisplayName(fullName.trim());
+  await saveRememberMe(true, email);
+}
 }

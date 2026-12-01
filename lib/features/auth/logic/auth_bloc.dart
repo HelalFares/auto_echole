@@ -115,4 +115,17 @@ class AuthBloc extends Bloc<AuthEvent, AuthState> {
   String _cleanError(Object e) {
     return e.toString().replaceFirst('Exception: ', '');
   }
+  
+  on<AuthSignUpRequested>((event, emit) async {
+  emit(AuthLoading());
+  try {
+    await _repo.signUp(event.fullName, event.email, event.password);
+    final user = _repo.currentUser;
+    if (user != null) emit(Authenticated(user));
+  } on FirebaseAuthException catch (e) {
+    emit(AuthFailure(_mapFirebaseError(e.code)));
+  } catch (e) {
+    emit(AuthFailure(_cleanError(e)));
+  }
+});
 }

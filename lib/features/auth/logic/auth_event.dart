@@ -40,4 +40,12 @@ class AuthResetPasswordRequested extends AuthEvent {
   List<Object?> get props => [email];
 }
 
+class AuthSignUpRequested extends AuthEvent {
+  final String fullName;
+  final String email;
+  final String password;
+  AuthSignUpRequested(this.fullName, this.email, this.password);
+  @override
+  List<Object?> get props => [fullName, email, password];
+}
 class AuthLogoutRequested extends AuthEvent {}

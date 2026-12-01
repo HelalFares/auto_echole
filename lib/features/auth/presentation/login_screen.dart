@@ -6,6 +6,8 @@ import '../logic/auth_bloc.dart';
 import '../logic/auth_event.dart';
 import '../logic/auth_state.dart';
 import 'forgot_password_screen.dart';
+import '../../../core/widgets/brand_logo.dart';
+import 'signup_screen.dart';
 
 class LoginScreen extends StatefulWidget {
   const LoginScreen({super.key});

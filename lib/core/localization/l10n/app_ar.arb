@@ -30,5 +30,18 @@
   "enterSmsCode": "أدخل رمز التحقق المكون من 6 أرقام",
   "verifyCode": "تأكيد",
   "errorTitle": "خطأ في تسجيل الدخول",
-  "okButton": "حسناً"
+  "okButton": "حسناً",
+  "brandSlogan": "أوتو بايلوت – تسيير ذكي لمدرسة السياقة",
+"poweredBy": "من تطوير New Vision DZ",
+"welcomeBack": "مرحباً بك في NV PermisPro",
+"signInSubtitle": "سيّر مترشحيك، حصصك وامتحاناتك بكل احترافية وذكاء.",
+"createAccountTitle": "إنشاء حساب جديد",
+"createAccountSubtitle": "ابدأ التسيير الرقمي لمدرسة السياقة في أقل من دقيقة.",
+"fullNameLabel": "اسم مدرسة السياقة أو المسيّر",
+"signUpButton": "إنشاء الحساب",
+"noAccountYet": "جديد في NV PermisPro؟",
+"createOne": "أنشئ حساباً",
+"alreadyHaveAccount": "لديك حساب بالفعل؟",
+"signInNow": "تسجيل الدخول",
+"phoneSignUpHint": "تسجيل دخول أو إنشاء حساب سريع عبر رمز SMS"
 }
